@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm liubdev 👋
 
-<!--
-**liubdev/liubdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+把日常灵感做成能用的小工具，也偶尔做点浪漫的东西。
 
-Here are some ideas to get you started:
+### Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🚗 [AutoDrive](https://github.com/liubdev/AutoDrive) — Windows 自动化框架
+- 🌴 [offday](https://github.com/liubdev/offday) — 假期星球
+- ✨ [A Page of Stars](https://github.com/liubdev/a-page-of-stars) — 多语言星空情书
+
+### Currently
+
+探索自动化、实用应用和更有趣的 Web 小项目。
+
+---
+
+欢迎交流想法，或者一起把小点子做出来。
